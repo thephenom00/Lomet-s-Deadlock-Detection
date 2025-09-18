@@ -1,0 +1,1 @@
+curl "http://localhost:7011/getResources?param1=R1&param2=R3"
